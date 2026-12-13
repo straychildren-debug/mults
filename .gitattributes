@@ -1,0 +1,11 @@
+* text=auto
+*.js text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf
+*.csv text eol=crlf
+*.txt text eol=lf
+*.png binary
+*.mp4 binary
+*.m4a binary
+*.pdf binary
+*.wav binary
