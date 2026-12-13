@@ -1,0 +1,33 @@
+{
+  "dva-kapitana/Dva-kapitana-Animatic.mp4": {
+    "sha256": "8293778e5cdf75bacbfc5bdced879f51b8b818afda09e29bb1e8f90905e1a058",
+    "parts": [
+      "media-parts/Dva-kapitana-Animatic.mp4.001",
+      "media-parts/Dva-kapitana-Animatic.mp4.002",
+      "media-parts/Dva-kapitana-Animatic.mp4.003",
+      "media-parts/Dva-kapitana-Animatic.mp4.004",
+      "media-parts/Dva-kapitana-Animatic.mp4.005"
+    ]
+  },
+  "dva-kapitana/Dva-kapitana-Storyboard.pdf": {
+    "sha256": "246b7807030688a974d37f7a76bca10ceb8b63e6a9f3071a2960e8caaa3aaf17",
+    "parts": [
+      "media-parts/Dva-kapitana-Storyboard.pdf.001",
+      "media-parts/Dva-kapitana-Storyboard.pdf.002",
+      "media-parts/Dva-kapitana-Storyboard.pdf.003"
+    ]
+  },
+  "dva-kapitana/Reference/Dva_kapitana.mp4": {
+    "sha256": "2d3e5fffaa1f38dd3d93fae2c8bf8a2b8912f32e60c816cb09f371a3773a5ef1",
+    "parts": [
+      "media-parts/Dva_kapitana.mp4.001",
+      "media-parts/Dva_kapitana.mp4.002",
+      "media-parts/Dva_kapitana.mp4.003",
+      "media-parts/Dva_kapitana.mp4.004",
+      "media-parts/Dva_kapitana.mp4.005",
+      "media-parts/Dva_kapitana.mp4.006",
+      "media-parts/Dva_kapitana.mp4.007",
+      "media-parts/Dva_kapitana.mp4.008"
+    ]
+  }
+}

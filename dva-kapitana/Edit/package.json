@@ -1,0 +1,10 @@
+{
+  "name": "dva-kapitana-motion",
+  "private": true,
+  "scripts": {
+    "fill": "node v2/animate.js missing",
+    "motion": "node v2/animate.js",
+    "finale": "node v2/animate.js finale"
+  },
+  "dependencies": {"@napi-rs/canvas": "0.1.100"}
+}
